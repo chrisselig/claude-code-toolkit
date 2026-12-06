@@ -83,6 +83,7 @@ nav:
     - Diagnosing Bugs: skills/diagnosing-bugs.md
     - Research: skills/research.md
     - TDD + BDD: skills/tdd-bdd.md
+    - Queue: skills/queue.md
   - Commands:
     - Overview: commands/index.md
     - Status: commands/status.md
