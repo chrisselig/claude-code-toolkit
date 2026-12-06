@@ -4,9 +4,9 @@ Scaffold a new Python project with a standard directory layout, `pyproject.toml`
 
 ## How It Works
 
-1. **Gather inputs** -- Ask for the project name, a brief description, and the target Python version (defaults to 3.12).
-2. **Create the directory structure** -- Generate the standard src-layout project.
-3. **Generate configuration files** -- Write `pyproject.toml`, `.gitignore`, `.env.example`, and `CLAUDE.md`.
+1. **Gather inputs** -- Ask for the project name, a brief description, the target Python version (defaults to 3.12), and whether to wire in BDD scaffolding (`pytest-bdd`) — see [TDD + BDD](tdd-bdd.md) for the workflow it supports.
+2. **Create the directory structure** -- Generate the standard src-layout project, including `tests/features/` if BDD scaffolding was requested.
+3. **Generate configuration files** -- Write `pyproject.toml`, `.gitignore`, `.env.example`, and `CLAUDE.md`. If BDD scaffolding was requested, also write an example `.feature` file and its `pytest-bdd` step definitions, wired to real (non-stub) code.
 4. **Wire up pre-commit** -- Generate `.pre-commit-config.yaml` (trailing-whitespace, end-of-file-fixer, check-yaml, ruff, ruff-format) and run `pre-commit install`, so lint/format run before every commit instead of never getting added later.
 5. **Initialize git** -- Run `git init`, stage all files, and create the initial commit (pre-commit runs on this commit too).
 6. **Create GitHub repo** -- If requested, run `gh repo create` to create a remote repository.
@@ -21,7 +21,10 @@ project_name/
 │   └── main.py
 ├── tests/
 │   ├── __init__.py
-│   └── test_main.py
+│   ├── test_main.py
+│   └── features/            # only if BDD scaffolding was requested
+│       ├── example.feature
+│       └── test_example.py  # step definitions, via pytest-bdd
 ├── pyproject.toml
 ├── requirements.txt
 ├── .env.example
@@ -48,6 +51,7 @@ dev = [
     "pytest>=8.0",
     "pytest-asyncio>=0.24",
     "ruff>=0.8",
+    # "pytest-bdd>=7.0",  # added only if BDD scaffolding was requested
 ]
 
 [tool.ruff]

@@ -82,6 +82,7 @@ nav:
     - Wizard: skills/wizard.md
     - Diagnosing Bugs: skills/diagnosing-bugs.md
     - Research: skills/research.md
+    - TDD + BDD: skills/tdd-bdd.md
   - Commands:
     - Overview: commands/index.md
     - Status: commands/status.md
