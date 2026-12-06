@@ -1,6 +1,6 @@
 # Skills Overview
 
-The Claude Code Toolkit ships with 31 built-in skills that automate common development and data engineering workflows. Each skill is a structured procedure that Claude follows step-by-step, ensuring consistent, high-quality results.
+The Claude Code Toolkit ships with 32 built-in skills that automate common development and data engineering workflows. Each skill is a structured procedure that Claude follows step-by-step, ensuring consistent, high-quality results.
 
 ## Skills by Category
 
@@ -58,6 +58,12 @@ The Claude Code Toolkit ships with 31 built-in skills that automate common devel
 | Skill | Description |
 |-------|-------------|
 | [Lint Fix](lint-fix.md) | Auto-detect the project linter and fix all errors without manual intervention |
+
+### Testing
+
+| Skill | Description |
+|-------|-------------|
+| [TDD + BDD](tdd-bdd.md) | Spec behavior as a BDD scenario, then implement it via TDD red-green-refactor |
 
 ### Dashboards and Visualization
 
