@@ -13,10 +13,13 @@ These are the global skills and commands I use across all my projects. They live
 ```bash
 # Clone into your home directory
 git clone git@github.com:chrisselig/claude-code-toolkit.git ~/claude-code-toolkit
+cd ~/claude-code-toolkit
 
 # Symlink into Claude Code's config
-ln -sf ~/claude-code-toolkit/skills/* ~/.claude/skills/
-ln -sf ~/claude-code-toolkit/commands/* ~/.claude/commands/
+./scripts/sync-skills.sh
+
+# One-time: auto-run that sync after every future `git pull`/merge
+git config core.hooksPath .githooks
 ```
 
 Or copy individual files:
@@ -25,6 +28,14 @@ Or copy individual files:
 # Just want the PR skill?
 cp -r ~/claude-code-toolkit/skills/pr ~/.claude/skills/
 ```
+
+### Keeping skills in sync
+
+`git config core.hooksPath .githooks` (above) makes every `git pull` into
+this clone re-run `scripts/sync-skills.sh` automatically, so a newly merged
+skill or command is symlinked into `~/.claude/` without a manual step.
+Without that one-time config, run `./scripts/sync-skills.sh` yourself after
+pulling.
 
 ---
 
