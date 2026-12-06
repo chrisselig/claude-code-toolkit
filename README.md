@@ -190,6 +190,7 @@ Skills are multi-step workflows triggered with `/skill-name`. They guide Claude 
 | [Research](skills/research/) | `/research` | Delegate a factual investigation to a background agent that writes cited findings to a file |
 | [TDD + BDD](skills/tdd-bdd/) | `/tdd-bdd` | Spec behavior as a BDD scenario, then implement it via TDD red-green-refactor |
 | [Queue](skills/queue/) | `/queue` | Append incoming tweaks/corrections to the task tracker instead of dropping the in-progress task |
+| [Review Gauntlet](skills/review-gauntlet/) | `/review-gauntlet` | Hostile review, end-to-end verification, and an over-engineering cleanup pass, in order |
 
 ### Commands (quick actions)
 

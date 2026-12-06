@@ -1,6 +1,6 @@
 # Skills Overview
 
-The Claude Code Toolkit ships with 33 built-in skills that automate common development and data engineering workflows. Each skill is a structured procedure that Claude follows step-by-step, ensuring consistent, high-quality results.
+The Claude Code Toolkit ships with 34 built-in skills that automate common development and data engineering workflows. Each skill is a structured procedure that Claude follows step-by-step, ensuring consistent, high-quality results.
 
 ## Skills by Category
 
@@ -80,6 +80,7 @@ The Claude Code Toolkit ships with 33 built-in skills that automate common devel
 |-------|-------------|
 | [Diagnosing Bugs](diagnosing-bugs.md) | A disciplined loop for hard bugs: build a red-capable feedback loop before hypothesizing |
 | [Research](research.md) | Delegate a factual investigation to a background agent that writes cited findings to a file |
+| [Review Gauntlet](review-gauntlet.md) | Hostile review, end-to-end verification, and an over-engineering cleanup pass, in order |
 
 ### Workflow
 

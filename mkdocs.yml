@@ -84,6 +84,7 @@ nav:
     - Research: skills/research.md
     - TDD + BDD: skills/tdd-bdd.md
     - Queue: skills/queue.md
+    - Review Gauntlet: skills/review-gauntlet.md
   - Commands:
     - Overview: commands/index.md
     - Status: commands/status.md
